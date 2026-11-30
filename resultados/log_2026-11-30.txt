@@ -1,55 +1,55 @@
-06:51:07 1/4 Construyendo universo
-06:51:08   S&P 500          503 tickers
-06:51:08   S&P 400 MidCap   400 tickers
-06:51:08   IBEX 35           35 tickers
-06:51:08   DAX               40 tickers
-06:51:08   MDAX              50 tickers
-06:51:08   CAC 40            40 tickers
-06:51:09   FTSE MIB          40 tickers
-06:51:09   AEX               25 tickers
-06:51:09   FTSE 100         100 tickers
-06:51:09   Manual             0 tickers
-06:51:09 Universo total (sin duplicados): 1228
-06:51:09 2/4 Descargando datos de 1228 empresas (puede tardar 15-40 min)
-06:51:32   descargados 50/1228
-06:51:54   descargados 100/1228
-06:52:16   descargados 150/1228
-06:52:38   descargados 200/1228
-06:52:59   descargados 250/1228
-06:53:21   descargados 300/1228
-06:53:43   descargados 350/1228
-06:54:05   descargados 400/1228
-06:54:27   descargados 450/1228
-06:54:36 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: FOX"}}}
-06:54:49   descargados 500/1228
-06:55:10   descargados 550/1228
-06:55:32   descargados 600/1228
-06:55:54   descargados 650/1228
-06:56:15   descargados 700/1228
-06:56:38   descargados 750/1228
-06:56:59   descargados 800/1228
-06:57:22   descargados 850/1228
-06:57:43   descargados 900/1228
-06:58:05   descargados 950/1228
-06:58:27   descargados 1000/1228
-06:58:49   descargados 1050/1228
-06:59:12   descargados 1100/1228
-06:59:34   descargados 1150/1228
-06:59:56   descargados 1200/1228
-07:00:08   descargados 1228/1228
-07:00:08 3/4 Puntuando
-07:00:08    496 superan filtros, 732 excluidas
-07:00:08 4/4 Exportando
-07:00:09 Excel generado: /home/runner/work/Screener/Screener/resultados/screener_2026-11-30.xlsx
-07:00:09 Correo no configurado (variables SCREENER_EMAIL_*); se omite el envío
+15:31:19 1/4 Construyendo universo
+15:31:19   S&P 500          503 tickers
+15:31:19   S&P 400 MidCap   400 tickers
+15:31:19   IBEX 35           35 tickers
+15:31:19   DAX               40 tickers
+15:31:19   MDAX              50 tickers
+15:31:19   CAC 40            40 tickers
+15:31:19   FTSE MIB          40 tickers
+15:31:19   AEX               25 tickers
+15:31:19   FTSE 100         100 tickers
+15:31:19   Manual             0 tickers
+15:31:19 Universo total (sin duplicados): 1228
+15:31:19 2/4 Descargando datos de 1228 empresas (puede tardar 15-40 min)
+15:31:42   descargados 50/1228
+15:32:04   descargados 100/1228
+15:32:26   descargados 150/1228
+15:32:48   descargados 200/1228
+15:33:10   descargados 250/1228
+15:33:32   descargados 300/1228
+15:33:54   descargados 350/1228
+15:34:15   descargados 400/1228
+15:34:37   descargados 450/1228
+15:34:46 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: FOX"}}}
+15:34:58   descargados 500/1228
+15:35:20   descargados 550/1228
+15:35:42   descargados 600/1228
+15:36:03   descargados 650/1228
+15:36:25   descargados 700/1228
+15:36:47   descargados 750/1228
+15:37:09   descargados 800/1228
+15:37:30   descargados 850/1228
+15:37:52   descargados 900/1228
+15:38:14   descargados 950/1228
+15:38:36   descargados 1000/1228
+15:38:57   descargados 1050/1228
+15:39:19   descargados 1100/1228
+15:39:41   descargados 1150/1228
+15:40:02   descargados 1200/1228
+15:40:15   descargados 1228/1228
+15:40:15 3/4 Puntuando
+15:40:15    496 superan filtros, 732 excluidas
+15:40:15 4/4 Exportando
+15:40:16 Excel generado: /home/runner/work/Screener/Screener/resultados/screener_2026-11-30.xlsx
+15:40:16 Correo no configurado (variables SCREENER_EMAIL_*); se omite el envío
 
 TOP 10
  ranking  ticker                         empresa          sector  puntuacion
        1    SNDK             Sandisk Corporation      Technology        96.6
        2     PBF                 PBF Energy Inc.          Energy        92.2
        3    DINO         HF Sinclair Corporation          Energy        90.1
-       4 NDX1.DE Nordex SE                     I     Industrials        89.3
-       5      MU         Micron Technology, Inc.      Technology        89.0
+       4 NDX1.DE Nordex SE                     I     Industrials        89.0
+       5      MU         Micron Technology, Inc.      Technology        88.6
        6      CF    CF Industries Holdings, Inc. Basic Materials        86.1
        7     VLO       Valero Energy Corporation          Energy        84.8
        8     APA                 APA Corporation          Energy        83.9
