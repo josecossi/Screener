@@ -77,8 +77,8 @@ AWK,"American Water Works Company, I",Utilities,FCF negativo o desconocido
 AXON,"Axon Enterprise, Inc.",Industrials,Deuda neta/EBITDA alta o desconocida
 AXP,American Express Company,Financial Services,Sector financiero (métricas no aplicables)
 AZM.MI,AZIMUT,Financial Services,Sector financiero (métricas no aplicables)
-AZO,"AutoZone, Inc.",Consumer Cyclical,ROE bajo o desconocido
 BA,Boeing Company (The),Industrials,Deuda neta/EBITDA alta o desconocida
+AZO,"AutoZone, Inc.",Consumer Cyclical,ROE bajo o desconocido
 BAC,Bank of America Corporation,Financial Services,Sector financiero (métricas no aplicables)
 BAH,Booz Allen Hamilton Holding Cor,Industrials,Deuda neta/EBITDA alta o desconocida
 BALL,Ball Corporation,Consumer Cyclical,Deuda neta/EBITDA alta o desconocida
@@ -135,13 +135,13 @@ CA.PA,CARREFOUR,Consumer Defensive,Deuda neta/EBITDA alta o desconocida
 CABK.MC,"CAIXABANK, S.A.",Financial Services,Sector financiero (métricas no aplicables)
 CACI,"CACI International, Inc.",Technology,Deuda neta/EBITDA alta o desconocida
 CAH,"Cardinal Health, Inc.",Healthcare,ROE bajo o desconocido
-CAR,"Avis Budget Group, Inc.",Industrials,Deuda neta/EBITDA alta o desconocida
 CARR,Carrier Global Corporation,Industrials,Deuda neta/EBITDA alta o desconocida
+CAR,"Avis Budget Group, Inc.",Industrials,Deuda neta/EBITDA alta o desconocida
 CAVA,"CAVA Group, Inc.",Consumer Cyclical,FCF negativo o desconocido
 CB,Chubb Limited,Financial Services,Sector financiero (métricas no aplicables)
 CBK.DE,Commerzbank AG                I,Financial Services,Sector financiero (métricas no aplicables)
-CBOE,"Cboe Global Markets, Inc.",Financial Services,Sector financiero (métricas no aplicables)
 CBRE,CBRE Group Inc,Real Estate,Deuda neta/EBITDA alta o desconocida
+CBOE,"Cboe Global Markets, Inc.",Financial Services,Sector financiero (métricas no aplicables)
 CBSH,"Commerce Bancshares, Inc.",Financial Services,Sector financiero (métricas no aplicables)
 CCI,Crown Castle Inc.,Real Estate,Deuda neta/EBITDA alta o desconocida
 CCL,Carnival Corporation Ltd.,Consumer Cyclical,Deuda neta/EBITDA alta o desconocida
@@ -170,12 +170,12 @@ COHR,Coherent Corp.,Technology,FCF negativo o desconocido
 COIN,"Coinbase Global, Inc.",Financial Services,Sector financiero (métricas no aplicables)
 COL.MC,"COLONIAL SFL, SOCIMI. S.A.",Real Estate,FCF negativo o desconocido
 COLB,"Columbia Banking System, Inc.",Financial Services,Sector financiero (métricas no aplicables)
-CON.DE,CONTINENTAL AG                I,Consumer Cyclical,FCF negativo o desconocido
+CON.DE,CONTINENTAL AG                I,Consumer Cyclical,Capitalización insuficiente o desconocida
 COO,"The Cooper Companies, Inc.",Healthcare,ROE bajo o desconocido
 CPR.MI,CAMPARI,Consumer Defensive,Deuda neta/EBITDA alta o desconocida
 CPT,Camden Property Trust,Real Estate,Deuda neta/EBITDA alta o desconocida
 CRBG,Corebridge Financial Inc.,Financial Services,Sector financiero (métricas no aplicables)
-CRDA.L,CRODA INTERNATIONAL PLC ORD 10.,Basic Materials,ROE bajo o desconocido
+CRDA.L,CRODA INTERNATIONAL PLC ORD 10.,Basic Materials,Capitalización insuficiente o desconocida
 CRL,Charles River Laboratories Inte,Healthcare,ROE bajo o desconocido
 CRWD,"CrowdStrike Holdings, Inc.",Technology,ROE bajo o desconocido
 CS.PA,AXA,Financial Services,Sector financiero (métricas no aplicables)
@@ -221,8 +221,8 @@ ECHO,EchoStar Corporation,Communication Services,FCF negativo o desconocido
 ECL,Ecolab Inc.,Basic Materials,Deuda neta/EBITDA alta o desconocida
 ECV.DE,,,Sin datos: sin precio o divisa
 ED,"Consolidated Edison, Inc.",Utilities,FCF negativo o desconocido
-EG,"Everest Group, Ltd.",Financial Services,Sector financiero (métricas no aplicables)
 EGP,"EastGroup Properties, Inc.",Real Estate,Deuda neta/EBITDA alta o desconocida
+EG,"Everest Group, Ltd.",Financial Services,Sector financiero (métricas no aplicables)
 EIX,Edison International,Utilities,FCF negativo o desconocido
 EL,"Estee Lauder Companies, Inc. (T",Consumer Defensive,ROE bajo o desconocido
 EL.PA,ESSILORLUXOTTICA,Healthcare,ROE bajo o desconocido
@@ -287,7 +287,8 @@ FNF,"Fidelity National Financial, In",Financial Services,Sector financiero (mét
 FOUR,"Shift4 Payments, Inc.",Technology,Deuda neta/EBITDA alta o desconocida
 FR,"First Industrial Realty Trust, ",Real Estate,Deuda neta/EBITDA alta o desconocida
 FRA.DE,Fraport AG Ffm.Airport.Ser.AG I,Industrials,FCF negativo o desconocido
-FRE.DE,Fresenius SE & Co. KGaA       N,Healthcare,Deuda neta/EBITDA alta o desconocida
+FRE.DE,Fresenius SE & Co. KGaA       N,Healthcare,Capitalización insuficiente o desconocida
+FRES.L,FRESNILLO PLC ORD USD0.50,Basic Materials,Capitalización insuficiente o desconocida
 FRT,Federal Realty Investment Trust,Real Estate,Deuda neta/EBITDA alta o desconocida
 G.MI,GENERALI,Financial Services,Sector financiero (métricas no aplicables)
 G24.DE,Scout24 SE                    N,Communication Services,FCF negativo o desconocido
@@ -323,8 +324,9 @@ HFG.DE,HelloFresh SE                 I,Consumer Defensive,Capitalización insufi
 HGV,Hilton Grand Vacations Inc.,Consumer Cyclical,Deuda neta/EBITDA alta o desconocida
 HIG,"The Hartford Insurance Group, I",Financial Services,Sector financiero (métricas no aplicables)
 HIMS,"Hims & Hers Health, Inc.",Healthcare,Deuda neta/EBITDA alta o desconocida
-HLE.DE,HELLA GmbH & Co. KGaA         I,Consumer Cyclical,Liquidez insuficiente o desconocida
+HLE.DE,HELLA GmbH & Co. KGaA         I,Consumer Cyclical,Capitalización insuficiente o desconocida
 HLI,"Houlihan Lokey, Inc.",Financial Services,Sector financiero (métricas no aplicables)
+HLMA.L,HALMA PLC ORD 10P,Industrials,Capitalización insuficiente o desconocida
 HLNE,Hamilton Lane Incorporated,Financial Services,Sector financiero (métricas no aplicables)
 HLT,Hilton Worldwide Holdings Inc.,Consumer Cyclical,Deuda neta/EBITDA alta o desconocida
 HNR1.DE,HANNOVER RUECK SE NA O.N.,Financial Services,Sector financiero (métricas no aplicables)
@@ -372,6 +374,7 @@ IQV,"IQVIA Holdings, Inc.",Healthcare,Deuda neta/EBITDA alta o desconocida
 IRM,Iron Mountain Incorporated (Del,Real Estate,FCF negativo o desconocido
 IRT,"Independence Realty Trust, Inc.",Real Estate,Deuda neta/EBITDA alta o desconocida
 ISP.MI,INTESA SANPAOLO,Financial Services,Sector financiero (métricas no aplicables)
+ITRK.L,INTERTEK GROUP PLC ORD 1P,Industrials,Capitalización insuficiente o desconocida
 IVZ,Invesco Ltd,Financial Services,Sector financiero (métricas no aplicables)
 J,Jacobs Solutions Inc.,Industrials,ROE bajo o desconocido
 JAZZ,Jazz Pharmaceuticals plc,Healthcare,ROE bajo o desconocido
@@ -399,8 +402,8 @@ KRC,Kilroy Realty Corporation,Real Estate,Deuda neta/EBITDA alta o desconocida
 KRG,Kite Realty Group Trust,Real Estate,Deuda neta/EBITDA alta o desconocida
 KTOS,Kratos Defense & Security Solut,Industrials,FCF negativo o desconocido
 L,Loews Corporation,Financial Services,Sector financiero (métricas no aplicables)
-LAD,"Lithia Motors, Inc.",Consumer Cyclical,Deuda neta/EBITDA alta o desconocida
 LAMR,Lamar Advertising Company,Real Estate,Deuda neta/EBITDA alta o desconocida
+LAD,"Lithia Motors, Inc.",Consumer Cyclical,Deuda neta/EBITDA alta o desconocida
 LAND.L,LAND SECURITIES GROUP PLC ORD 1,Real Estate,Deuda neta/EBITDA alta o desconocida
 LEG.DE,LEG Immobilien SE             N,Real Estate,Deuda neta/EBITDA alta o desconocida
 LEN,Lennar Corporation,Consumer Cyclical,ROE bajo o desconocido
@@ -460,8 +463,8 @@ MTN,"Vail Resorts, Inc.",Consumer Cyclical,Deuda neta/EBITDA alta o desconocida
 MTS.MC,ARCELORMITTAL SA,Basic Materials,FCF negativo o desconocido
 MTZ,"MasTec, Inc.",Industrials,Deuda neta/EBITDA alta o desconocida
 MUV2.DE,MUENCHENER RUECKVERS.-GES. AG N,Financial Services,Sector financiero (métricas no aplicables)
-NCLH,Norwegian Cruise Line Holdings ,Consumer Cyclical,FCF negativo o desconocido
 NDA.DE,Aurubis AG                    I,Industrials,FCF negativo o desconocido
+NCLH,Norwegian Cruise Line Holdings ,Consumer Cyclical,FCF negativo o desconocido
 NDAQ,"Nasdaq, Inc.",Financial Services,Sector financiero (métricas no aplicables)
 NEE,"NextEra Energy, Inc.",Utilities,FCF negativo o desconocido
 NEXI.MI,NEXI,Technology,Deuda neta/EBITDA alta o desconocida
@@ -470,8 +473,8 @@ NG.L,NATIONAL GRID PLC ORD 12 204/47,Utilities,FCF negativo o desconocido
 NI,NiSource Inc,Utilities,FCF negativo o desconocido
 NJR,NewJersey Resources Corporation,Utilities,FCF negativo o desconocido
 NLY,Annaly Capital Management Inc.,Real Estate,FCF negativo o desconocido
-NNN,"NNN REIT, Inc.",Real Estate,FCF negativo o desconocido
 NN.AS,NN GROUP,Financial Services,Sector financiero (métricas no aplicables)
+NNN,"NNN REIT, Inc.",Real Estate,FCF negativo o desconocido
 NOV,NOV Inc.,Energy,ROE bajo o desconocido
 NOVT,Novanta Inc.,Technology,Deuda neta/EBITDA alta o desconocida
 NRG,"NRG Energy, Inc.",Utilities,Deuda neta/EBITDA alta o desconocida
@@ -481,13 +484,13 @@ NWG.L,NATWEST GROUP PLC ORD 107.69P,Financial Services,Sector financiero (métri
 NWS,News Corporation,Communication Services,ROE bajo o desconocido
 NWSA,News Corporation,Communication Services,ROE bajo o desconocido
 NXST,"Nexstar Media Group, Inc.",Communication Services,Deuda neta/EBITDA alta o desconocida
-O,Realty Income Corporation,Real Estate,Deuda neta/EBITDA alta o desconocida
 OC,Owens Corning Inc,Industrials,ROE bajo o desconocido
+O,Realty Income Corporation,Real Estate,Deuda neta/EBITDA alta o desconocida
 OGE,OGE Energy Corp,Utilities,Deuda neta/EBITDA alta o desconocida
-OGS,"ONE Gas, Inc.",Utilities,FCF negativo o desconocido
 OHI,"Omega Healthcare Investors, Inc",Real Estate,Deuda neta/EBITDA alta o desconocida
-OKE,"ONEOK, Inc.",Energy,Deuda neta/EBITDA alta o desconocida
+OGS,"ONE Gas, Inc.",Utilities,FCF negativo o desconocido
 OKTA,"Okta, Inc.",Technology,ROE bajo o desconocido
+OKE,"ONEOK, Inc.",Energy,Deuda neta/EBITDA alta o desconocida
 OMC,Omnicom Group Inc.,Communication Services,ROE bajo o desconocido
 ON,ON Semiconductor Corporation,Technology,ROE bajo o desconocido
 ONB,Old National Bancorp,Financial Services,Sector financiero (métricas no aplicables)
@@ -533,7 +536,8 @@ PSH.L,PERSHING SQUARE HOLDINGS LTD OR,Financial Services,Sector financiero (mét
 PSN,Parsons Corporation,Technology,ROE bajo o desconocido
 PSON.L,PEARSON PLC ORD 25P,Communication Services,ROE bajo o desconocido
 PST.MI,POSTE ITALIANE,Industrials,Deuda neta/EBITDA alta o desconocida
-PUM.DE,PUMA SE                       I,Consumer Cyclical,FCF negativo o desconocido
+PUB.PA,PUBLICIS GROUPE SA,Communication Services,Capitalización insuficiente o desconocida
+PUM.DE,PUMA SE                       I,Consumer Cyclical,Capitalización insuficiente o desconocida
 PVH,PVH Corp.,Consumer Cyclical,Deuda neta/EBITDA alta o desconocida
 PYPL,"PayPal Holdings, Inc.",Financial Services,Sector financiero (métricas no aplicables)
 Q,"Qnity Electronics, Inc.",Technology,ROE bajo o desconocido
@@ -575,6 +579,7 @@ SBUX,Starbucks Corporation,Consumer Cyclical,Deuda neta/EBITDA alta o desconocid
 SCHW,Charles Schwab Corporation (The,Financial Services,Sector financiero (métricas no aplicables)
 SCI,Service Corporation Internation,Consumer Cyclical,Deuda neta/EBITDA alta o desconocida
 SCYR.MC,"SACYR, S.A.",Industrials,FCF negativo o desconocido
+SDF.DE,K+S Aktiengesellschaft        N,Basic Materials,Capitalización insuficiente o desconocida
 SDLF.L,STANDARD LIFE PLC ORD 10P,Financial Services,Sector financiero (métricas no aplicables)
 SEIC,SEI Investments Company,Financial Services,Sector financiero (métricas no aplicables)
 SF,Stifel Financial Corporation,Financial Services,Sector financiero (métricas no aplicables)
@@ -602,7 +607,7 @@ SOLV,Solventum Corporation,Healthcare,Deuda neta/EBITDA alta o desconocida
 SON,Sonoco Products Company,Consumer Cyclical,Deuda neta/EBITDA alta o desconocida
 SPG,"Simon Property Group, Inc.",Real Estate,Deuda neta/EBITDA alta o desconocida
 SPGI,S&P Global Inc.,Financial Services,Sector financiero (métricas no aplicables)
-SPM.MI,SAIPEM,Energy,FCF negativo o desconocido
+SPM.MI,SAIPEM,Energy,Capitalización insuficiente o desconocida
 SR,Spire Inc.,Utilities,FCF negativo o desconocido
 SRE,DBA Sempra,Utilities,FCF negativo o desconocido
 SRG.MI,SNAM,Utilities,FCF negativo o desconocido
@@ -631,11 +636,11 @@ TCBI,"Texas Capital Bancshares, Inc.",Desconocido,FCF negativo o desconocido
 T,AT&T Inc.,Communication Services,Deuda neta/EBITDA alta o desconocida
 TDG,Transdigm Group Incorporated,Industrials,Deuda neta/EBITDA alta o desconocida
 TDY,Teledyne Technologies Incorpora,Technology,ROE bajo o desconocido
-TECH,Bio-Techne Corp,Healthcare,ROE bajo o desconocido
 TEF.MC,"TELEFONICA,S.A.",Communication Services,Deuda neta/EBITDA alta o desconocida
+TECH,Bio-Techne Corp,Healthcare,ROE bajo o desconocido
 TEG.DE,TAG Immobilien AG             I,Real Estate,Deuda neta/EBITDA alta o desconocida
-TFC,Truist Financial Corporation,Financial Services,Sector financiero (métricas no aplicables)
 TEX,Terex Corporation,Industrials,Deuda neta/EBITDA alta o desconocida
+TFC,Truist Financial Corporation,Financial Services,Sector financiero (métricas no aplicables)
 THG,Hanover Insurance Group Inc,Financial Services,Sector financiero (métricas no aplicables)
 THO,"Thor Industries, Inc.",Consumer Cyclical,ROE bajo o desconocido
 TIT.MI,TELECOM ITALIA,Communication Services,ROE bajo o desconocido
@@ -693,14 +698,14 @@ VRSK,"Verisk Analytics, Inc.",Industrials,ROE bajo o desconocido
 VRSN,"VeriSign, Inc.",Technology,ROE bajo o desconocido
 VTR,"Ventas, Inc.",Real Estate,Deuda neta/EBITDA alta o desconocida
 VTRS,Viatris Inc.,Healthcare,ROE bajo o desconocido
-VVV,Valvoline Inc.,Consumer Cyclical,Deuda neta/EBITDA alta o desconocida
 VYLR,Vylor Inc.,Financial Services,Sector financiero (métricas no aplicables)
+VVV,Valvoline Inc.,Consumer Cyclical,Deuda neta/EBITDA alta o desconocida
 VZ,Verizon Communications Inc.,Communication Services,Deuda neta/EBITDA alta o desconocida
 WAF.DE,Siltronic AG                  N,Technology,ROE bajo o desconocido
 WAL,Western Alliance Bancorporation,Financial Services,Sector financiero (métricas no aplicables)
 WAT,Waters Corporation,Healthcare,FCF negativo o desconocido
 WCC,"WESCO International, Inc.",Industrials,Deuda neta/EBITDA alta o desconocida
-WCH.DE,Wacker Chemie AG              I,Basic Materials,ROE bajo o desconocido
+WCH.DE,Wacker Chemie AG              I,Basic Materials,Capitalización insuficiente o desconocida
 WEC,"WEC Energy Group, Inc.",Utilities,FCF negativo o desconocido
 WELL,Welltower Inc.,Real Estate,Deuda neta/EBITDA alta o desconocida
 WFC,Wells Fargo & Company,Financial Services,Sector financiero (métricas no aplicables)
