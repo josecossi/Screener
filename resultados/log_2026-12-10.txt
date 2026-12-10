@@ -1,0 +1,58 @@
+19:45:09 1/4 Construyendo universo
+19:45:10   S&P 500          503 tickers
+19:45:10   S&P 400 MidCap   400 tickers
+19:45:10   IBEX 35           35 tickers
+19:45:10   DAX               40 tickers
+19:45:10   MDAX              50 tickers
+19:45:10   CAC 40            40 tickers
+19:45:11   FTSE MIB          40 tickers
+19:45:11   AEX               25 tickers
+19:45:11   FTSE 100         100 tickers
+19:45:11   Manual             0 tickers
+19:45:11 Universo total (sin duplicados): 1228
+19:45:11 2/4 Descargando datos de 1228 empresas (puede tardar 15-40 min)
+19:45:31   descargados 50/1228
+19:45:50   descargados 100/1228
+19:46:09   descargados 150/1228
+19:46:28   descargados 200/1228
+19:46:47   descargados 250/1228
+19:47:06   descargados 300/1228
+19:47:25   descargados 350/1228
+19:47:44   descargados 400/1228
+19:48:03   descargados 450/1228
+19:48:11 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: FOX"}}}
+19:48:22   descargados 500/1228
+19:48:41   descargados 550/1228
+19:49:00   descargados 600/1228
+19:49:19   descargados 650/1228
+19:49:38   descargados 700/1228
+19:49:57   descargados 750/1228
+19:50:16   descargados 800/1228
+19:50:35   descargados 850/1228
+19:50:54   descargados 900/1228
+19:51:12   descargados 950/1228
+19:51:31   descargados 1000/1228
+19:51:50   descargados 1050/1228
+19:52:09   descargados 1100/1228
+19:52:15 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TXCP[35]"}}}
+19:52:28   descargados 1150/1228
+19:52:47   descargados 1200/1228
+19:52:58   descargados 1228/1228
+19:52:58 3/4 Puntuando
+19:52:58    499 superan filtros, 729 excluidas
+19:52:58 4/4 Exportando
+19:52:58 Excel generado: /home/runner/work/Screener/Screener/resultados/screener_2026-12-10.xlsx
+19:52:58 Correo no configurado (variables SCREENER_EMAIL_*); se omite el envío
+
+TOP 10
+ ranking  ticker                         empresa            sector  puntuacion
+       1    SNDK             Sandisk Corporation        Technology        96.6
+       2     PBF                 PBF Energy Inc.            Energy        92.5
+       3    DINO         HF Sinclair Corporation            Energy        90.0
+       4 NDX1.DE Nordex SE                     I       Industrials        85.9
+       5      CF    CF Industries Holdings, Inc.   Basic Materials        85.8
+       6     APA                 APA Corporation            Energy        85.3
+       7     HPQ                         HP Inc.        Technology        84.3
+       8     WEX                        WEX Inc.        Technology        82.9
+       9     ANF     Abercrombie & Fitch Company Consumer Cyclical        82.4
+      10     ULS               UL Solutions Inc.       Industrials        81.8
