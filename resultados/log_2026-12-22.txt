@@ -1,0 +1,57 @@
+11:40:06 1/4 Construyendo universo
+11:40:06   S&P 500          503 tickers
+11:40:07   S&P 400 MidCap   400 tickers
+11:40:07   IBEX 35           35 tickers
+11:40:07   DAX               40 tickers
+11:40:07   MDAX              50 tickers
+11:40:07   CAC 40            40 tickers
+11:40:07   FTSE MIB          40 tickers
+11:40:07   AEX               25 tickers
+11:40:07   FTSE 100         100 tickers
+11:40:07   Manual             0 tickers
+11:40:07 Universo total (sin duplicados): 1228
+11:40:07 2/4 Descargando datos de 1228 empresas (puede tardar 15-40 min)
+11:40:34   descargados 50/1228
+11:40:58   descargados 100/1228
+11:41:23   descargados 150/1228
+11:41:47   descargados 200/1228
+11:42:12   descargados 250/1228
+11:42:37   descargados 300/1228
+11:43:01   descargados 350/1228
+11:43:26   descargados 400/1228
+11:43:51   descargados 450/1228
+11:44:02 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: FOX"}}}
+11:44:16   descargados 500/1228
+11:44:41   descargados 550/1228
+11:45:06   descargados 600/1228
+11:45:31   descargados 650/1228
+11:45:56   descargados 700/1228
+11:46:20   descargados 750/1228
+11:46:45   descargados 800/1228
+11:47:10   descargados 850/1228
+11:47:35   descargados 900/1228
+11:47:59   descargados 950/1228
+11:48:24   descargados 1000/1228
+11:48:49   descargados 1050/1228
+11:49:13   descargados 1100/1228
+11:49:38   descargados 1150/1228
+11:50:02   descargados 1200/1228
+11:50:16   descargados 1228/1228
+11:50:16 3/4 Puntuando
+11:50:16    494 superan filtros, 734 excluidas
+11:50:16 4/4 Exportando
+11:50:17 Excel generado: /home/runner/work/Screener/Screener/resultados/screener_2026-12-22.xlsx
+11:50:17 Correo no configurado (variables SCREENER_EMAIL_*); se omite el envío
+
+TOP 10
+ ranking  ticker                         empresa            sector  puntuacion
+       1     PBF                 PBF Energy Inc.            Energy        92.7
+       2      CF    CF Industries Holdings, Inc.   Basic Materials        86.8
+       3 NDX1.DE Nordex SE                     I       Industrials        86.5
+       4     APA                 APA Corporation            Energy        86.0
+       5     HPQ                         HP Inc.        Technology        85.7
+       6     WEX                        WEX Inc.        Technology        82.9
+       7    SNDK             Sandisk Corporation        Technology        81.5
+       8     ULS               UL Solutions Inc.       Industrials        81.4
+       9     BBY              Best Buy Co., Inc. Consumer Cyclical        80.1
+      10     HON    Honeywell International Inc.       Industrials        79.9
